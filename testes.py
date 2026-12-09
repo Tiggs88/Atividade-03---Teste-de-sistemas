@@ -1,6 +1,6 @@
 import unittest
 
-from sistema_compras import (
+from sistemacompras import (
     FRETE_FIXO,
     Carrinho,
     interpretar_preco,
