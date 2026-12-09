@@ -1,9 +1,9 @@
 # Atividade-03---Teste-de-sistemas
 
-Alunos: Thiago Pereira 
-        Heitor Galvão 
-        Saymon Carvalho
-        Laysa Marcele
+Alunos: Thiago Pereira; 
+        Heitor Galvão; 
+        Saymon Carvalho; 
+        Laysa Marcele; 
 
 Linguagem: Python
 
